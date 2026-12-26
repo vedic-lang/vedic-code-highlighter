@@ -7,13 +7,13 @@
     <a href="https://vedic-lang.github.io/">Documentation</a> ·
     <a href="https://vedic-lang.github.io/vedic-ide">Online Ide</a>
     <br><br>
-    <i>Loved the tool? Please consider <a href="https://paypal.me/ptprashanttripathi/10">donating</a> to help it improve!</i>
+    <i>Loved the tool? Please consider <a href="https://paypal.me/PtPrashantTripathi/10">donating</a> to help it improve!</i>
     <br>
   <a href="https://paypal.me/PtPrashantTripathi">
         <img height='23' src="https://img.shields.io/badge/support-PayPal-blue?logo=PayPal&style=flat-square&label=Donate" alt="Donate"/>
     </a>
-  <a href='https://ko-fi.com/ptprashanttripathi' target='_blank'>
-        <img height='23' width="100" src='https://cdn.ko-fi.com/cdn/kofi3.png?v=2' alt='Buy Coffee for ptprashanttripathi' />
+  <a href='https://ko-fi.com/PtPrashantTripathi' target='_blank'>
+        <img height='23' width="100" src='https://cdn.ko-fi.com/cdn/kofi3.png?v=2' alt='Buy Coffee for PtPrashantTripathi' />
     </a>
   <a href="https://www.buymeacoffee.com/ptprashant09" target="_blank">
         <img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="23" width="100" style="border-radius:1px" />
@@ -36,14 +36,14 @@ Existing users of Vedic Syntax Highlighter can update their installed extension.
 
 ## 👤 Author
 
-<p><a href="https://github.com/ptprashanttripathi"><img width="60" src="https://avatars2.githubusercontent.com/u/26687933?s=200&v=4"/></a></p>
+<p><a href="https://github.com/PtPrashantTripathi"><img width="60" src="https://avatars2.githubusercontent.com/u/26687933?s=200&v=4"/></a></p>
 
-[**Pt. Prashant Tripathi**](https://github.com/ptprashanttripathi)
+[**Pt. Prashant Tripathi**](https://github.com/PtPrashantTripathi)
 
 - Twitter: [@ptprashant09](https://twitter.com/ptprashant09)
-- Github: [@ptprashanttripathi](https://github.com/ptprashanttripathi)
-- LinkedIn: [ptprashanttripathi](https://www.linkedin.com/in/ptprashanttripathi/)
-- Dev.to : [ptprashanttripathi](https://dev.to/ptprashanttripathi)
+- Github: [@PtPrashantTripathi](https://github.com/PtPrashantTripathi)
+- LinkedIn: [PtPrashantTripathi](https://www.linkedin.com/in/PtPrashantTripathi/)
+- Dev.to : [PtPrashantTripathi](https://dev.to/PtPrashantTripathi)
 
 ## 🤝 Contributing
 
@@ -67,11 +67,11 @@ For each release, merge the intended extension version into `main`. Open **Actio
 
 Give a ⭐️ if this project helped you!
 
-<a href="https://www.patreon.com/ptprashanttripathi"><img src="https://c5.patreon.com/external/logo/become_a_patron_button@2x.png" width="160"></a>
+<a href="https://www.patreon.com/PtPrashantTripathi"><img src="https://c5.patreon.com/external/logo/become_a_patron_button@2x.png" width="160"></a>
 
 ## 📝 License
 
-Copyright © 2022 [Pt. Prashant Tripathi](https://github.com/ptprashanttripathi).<br />
+Copyright © 2022 [Pt. Prashant Tripathi](https://github.com/PtPrashantTripathi).<br />
 See the [project license](https://github.com/vedic-lang/vedic-code-highlighter/blob/main/LICENSE).
 
 ***
